@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "prescription-management-web-v2",
+  "main": "worker.ts",
+  "compatibility_date": "2026-12-29",
+  "assets": {
+    "directory": "./out",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "vars": {
+    "API_BASE_URL": "https://prescription-management-clean-api.onrender.com"
+  }
+}
